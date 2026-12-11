@@ -186,9 +186,9 @@ export const PROJECTS = [
     badges: ["Ongoing", "React, AI / API"],
     title: "Travel Genie AI",
     description:
-      "Currently developing an AI-based travel planning web application offering personalized travel suggestions, itinerary planning, and AI API integration.",
+      "Developing an AI-based travel-planning web application to explore destinations, build personalized trips, and integrate itinerary and budget-planning features with AI/API.",
     role: "React Developer (Ongoing)",
-    tools: "React, JavaScript, HTML, CSS, AI / API",
+    tools: "HTML, CSS, JavaScript, React, AI / API Integration",
     linkText: "View on GitHub →",
     linkHref: "https://github.com/sriparnad206-sudo",
   },
@@ -197,16 +197,15 @@ export const PROJECTS = [
 export const EDUCATION = [
   {
     title: "Bachelor of Computer Application (2024 – 2027)",
-    detail: "Brainware University • CGPA: 7.90/10 (till 2nd year)",
+    detail: "Brainware University • CGPA: 7.90 / 10 (up to 2nd year)",
   },
   {
-    title: "Higher Secondary (2024)",
-    detail: "Badanganj High School (HS), WBCHSE • Percentage: 80%",
+    title: "Higher Secondary (HS) • 2024",
+    detail: "Badanganj High School (WBCHSE) • 80%",
   },
   {
-    title: "Secondary Examination (2022)",
-    detail:
-      "Badanganj Sri Sri Saradamoni Girls' High School (HS), WBBSE • Percentage: 76%",
+    title: "Secondary (Madhyamik) • 2022",
+    detail: "Badanganj Sri Sri Saradamoni Girls' High School (WBBSE) • 76%",
   },
 ];
 
@@ -214,17 +213,17 @@ export const ACHIEVEMENTS = [
   {
     title: "Practical Project Development",
     detail:
-      "Built a Personal Portfolio Website, Diet Planner, MediaVault, and more, demonstrating planning, creativity, and problem-solving.",
+      "Developed academic projects including a personal portfolio website and diet planner.",
   },
   {
     title: "College Technical & Team Activities",
     detail:
-      "Participated in college technical and team-based events, strengthening communication and collaboration skills.",
+      "Participated in college technical and team-based activities, strengthening collaboration and communication.",
   },
   {
     title: "Professional Growth",
     detail:
-      "Continuously developing skills in communication, MS Office, customer interaction, and presentation.",
+      "Continuously building skills in MS Office, customer interaction, and presentation.",
   },
 ];
 
@@ -232,9 +231,8 @@ export const CONTACT = {
   email: "sriparnad206@gmail.com",
   phoneDisplay: "+91 99336 45584",
   phoneHref: "tel:+919933645584",
-  location: "Barasat, Kolkata 700124",
+  location: "Barasat, Kolkata, West Bengal 700124",
   github: "https://github.com/sriparnad206-sudo",
   linkedin: "https://www.linkedin.com/in/sriparna-dutta-365a56329",
   resumePdf: "./assets/Sriparna_Dutta_Resume.pdf",
-  resumeOriginal: "./assets/Sriparna_Dutta_Resume_Original.jpg",
 };

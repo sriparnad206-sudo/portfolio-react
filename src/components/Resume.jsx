@@ -38,7 +38,7 @@ export default function Resume({ reducedMotion }) {
               and web projects.
             </p>
             <p className="resume-meta">
-              Format: PDF &amp; Original Resume Image &bull; Updated 2026
+              Format: PDF &bull; Updated 2026
             </p>
           </div>
           <div className="resume-action">
@@ -51,13 +51,13 @@ export default function Resume({ reducedMotion }) {
               Download Resume (PDF)
             </a>
             <a
-              href={CONTACT.resumeOriginal}
+              href={CONTACT.resumePdf}
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-outline"
               {...magnetic}
             >
-              View Original Resume
+              Preview Resume
             </a>
           </div>
         </div>

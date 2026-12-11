@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Photo Gallery MediaVault UI preview">
+  <defs>
+    <linearGradient id="mvbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ede9fe"/>
+      <stop offset="100%" stop-color="#e0e7ff"/>
+    </linearGradient>
+    <filter id="mvsh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#1e1b4b" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="640" height="360" fill="url(#mvbg)"/>
+  <g filter="url(#mvsh)">
+    <rect x="44" y="34" width="552" height="292" rx="14" fill="#ffffff"/>
+  </g>
+  <!-- Header -->
+  <rect x="68" y="52" width="108" height="14" rx="7" fill="#4f46e5"/>
+  <rect x="230" y="50" width="210" height="20" rx="10" fill="#f1f5f9"/>
+  <rect x="506" y="50" width="66" height="20" rx="10" fill="#eef2ff"/>
+  <line x1="44" y1="84" x2="596" y2="84" stroke="#e2e8f0"/>
+  <!-- Photo Masonry Grid -->
+  <rect x="68" y="102" width="158" height="104" rx="10" fill="#c7d2fe"/>
+  <circle cx="112" cy="140" r="16" fill="#eef2ff"/>
+  <path d="M78 194 L124 148 L158 178 L186 156 L216 194 Z" fill="#6366f1"/>
+
+  <rect x="241" y="102" width="158" height="104" rx="10" fill="#fbcfe8"/>
+  <circle cx="352" cy="134" r="14" fill="#fdf2f8"/>
+  <path d="M251 194 L298 142 L338 176 L364 152 L389 194 Z" fill="#ec4899" opacity="0.75"/>
+
+  <rect x="414" y="102" width="158" height="104" rx="10" fill="#bae6fd"/>
+  <circle cx="456" cy="136" r="14" fill="#f0f9ff"/>
+  <path d="M424 194 L474 144 L514 180 L542 158 L562 194 Z" fill="#0284c7" opacity="0.75"/>
+
+  <rect x="68" y="220" width="158" height="86" rx="10" fill="#fde68a"/>
+  <rect x="241" y="220" width="158" height="86" rx="10" fill="#bbf7d0"/>
+  <rect x="414" y="220" width="158" height="86" rx="10" fill="#ddd6fe"/>
+</svg>

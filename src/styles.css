@@ -439,17 +439,18 @@ h3 {
   animation: cursorBlink 1s step-end infinite;
 }
 
-.navbar,
-.hero {
-  position: relative;
-  z-index: 1;
-}
-
 .navbar {
+  position: relative;
+  z-index: 60;
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding-block: 1.25rem;
+}
+
+.hero {
+  position: relative;
+  z-index: 1;
 }
 
 .brand {
@@ -552,6 +553,19 @@ h3 {
   height: 2.5px;
   background-color: var(--text-primary);
   border-radius: 2px;
+  transition: transform 0.25s ease, opacity 0.2s ease;
+}
+
+.nav-toggle-btn[aria-expanded="true"] span:nth-child(1) {
+  transform: translateY(7.5px) rotate(45deg);
+}
+
+.nav-toggle-btn[aria-expanded="true"] span:nth-child(2) {
+  opacity: 0;
+}
+
+.nav-toggle-btn[aria-expanded="true"] span:nth-child(3) {
+  transform: translateY(-7.5px) rotate(-45deg);
 }
 
 .marquee-item {
@@ -1059,6 +1073,16 @@ h3 {
 }
 
 .project-thumb--poster img {
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.project-thumb--contain {
+  background-color: #131316;
+  padding: 0.45rem;
+}
+
+.project-thumb--contain img {
   object-fit: contain;
   border-radius: 6px;
 }
@@ -1845,22 +1869,39 @@ h3 {
   .nav-links {
     display: none;
     position: absolute;
-    top: 100%;
+    top: calc(100% + 0.35rem);
     left: 0;
     right: 0;
     flex-direction: column;
-    align-items: flex-start;
-    gap: 0.85rem;
-    background-color: var(--bg-surface);
-    border: 1px solid var(--border);
+    align-items: stretch;
+    gap: 0.4rem;
+    background-color: #16161b;
+    border: 1px solid rgba(225, 29, 72, 0.35);
     border-radius: var(--radius-md);
-    padding: 1.25rem;
-    box-shadow: var(--shadow-md);
-    z-index: 50;
+    padding: 1rem;
+    box-shadow: 0 22px 48px rgba(0, 0, 0, 0.88);
+    z-index: 70;
+  }
+
+  .nav-links li,
+  .nav-links a {
+    display: block;
+    width: 100%;
+  }
+
+  .nav-links a {
+    padding: 0.55rem 0.75rem;
+    border-radius: var(--radius-sm);
+  }
+
+  .nav-links a:not(.nav-cta):hover,
+  .nav-links a:not(.nav-cta).active {
+    background-color: rgba(255, 255, 255, 0.05);
   }
 
   .nav-links.is-open {
     display: flex;
+    animation: fadeSlideUp 0.22s ease forwards;
   }
 
   .hero-highlights,

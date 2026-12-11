@@ -135,8 +135,9 @@ export const PROJECTS = [
   {
     id: "diet-planner",
     category: "frontend",
-    image: "./assets/project-diet.svg",
-    alt: "Diet Planner personalized meal planning and calorie tracking interface",
+    image: "./assets/project-diet.jpg",
+    alt: "FitMeal Planner — Diet Planner personalized nutrition and BMI web app by Sriparna Dutta",
+    isContain: true,
     badges: ["May – June 2026", "HTML, CSS, JS"],
     title: "Diet Planner",
     description:
@@ -149,8 +150,9 @@ export const PROJECTS = [
   {
     id: "mediavault",
     category: "frontend",
-    image: "./assets/project-mediavault.svg",
-    alt: "Photo Gallery MediaVault React web application interface",
+    image: "./assets/project-mediavault.jpg",
+    alt: "Photo Gallery MediaVault React web application interface built by Sriparna Dutta",
+    isContain: true,
     badges: ["August 2026", "React.js, HTML, CSS"],
     title: "Photo Gallery — MediaVault",
     description:
@@ -163,8 +165,9 @@ export const PROJECTS = [
   {
     id: "dineflow",
     category: "fullstack",
-    image: "./assets/project-1.svg",
-    alt: "DineFlow Restaurant Management System admin dashboard interface",
+    image: "./assets/project-dineflow.jpg",
+    alt: "DineFlow Restaurant Management System dashboard interface built by Sriparna Dutta",
+    isContain: true,
     badges: ["Full Stack", "Node.js, Express, Angular"],
     title: "DineFlow – Restaurant Management System",
     description:
@@ -177,8 +180,9 @@ export const PROJECTS = [
   {
     id: "travel-genie",
     category: "frontend",
-    image: "./assets/project-travel.svg",
-    alt: "Travel Genie AI travel planning web application interface",
+    image: "./assets/project-travel.jpg",
+    alt: "Travel Genie AI travel planning web application interface built by Sriparna Dutta",
+    isContain: true,
     badges: ["Ongoing", "React, AI / API"],
     title: "Travel Genie AI",
     description:

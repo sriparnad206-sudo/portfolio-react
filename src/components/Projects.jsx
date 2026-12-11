@@ -31,7 +31,7 @@ function ProjectCard({ project, index, onPreview, reducedMotion }) {
       {...tilt}
     >
       <div
-        className={`project-thumb ${project.isPoster ? "project-thumb--poster" : ""}`}
+        className={`project-thumb ${project.isPoster ? "project-thumb--poster" : ""} ${project.isContain ? "project-thumb--contain" : ""}`}
       >
         <img src={project.image} alt={project.alt} />
       </div>

@@ -6,7 +6,7 @@ import {
   useReveal,
 } from "../hooks/usePortfolioEffects";
 
-export default function Resume({ reducedMotion }) {
+export default function Resume({ reducedMotion, onPreviewResume }) {
   const bannerRef = useRef(null);
   const eduRef = useRef(null);
   const achRef = useRef(null);
@@ -37,9 +37,7 @@ export default function Resume({ reducedMotion }) {
               University, academic record, graphic design &amp; frontend skills,
               and web projects.
             </p>
-            <p className="resume-meta">
-              Format: PDF &bull; Updated 2026
-            </p>
+            <p className="resume-meta">Format: PDF &bull; Updated 2026</p>
           </div>
           <div className="resume-action">
             <a
@@ -50,31 +48,33 @@ export default function Resume({ reducedMotion }) {
             >
               Download Resume (PDF)
             </a>
-            <a
-              href={CONTACT.resumePdf}
-              target="_blank"
-              rel="noopener noreferrer"
+            <button
+              type="button"
+              onClick={onPreviewResume}
               className="btn btn-outline"
               {...magnetic}
             >
               Preview Resume
-            </a>
+            </button>
           </div>
         </div>
 
         <div className="resume-details-grid">
           <div
             ref={eduRef}
-            className={`resume-detail-card reveal stagger-1 ${eduVisible ? "is-visible" : ""}`}
+            className={`resume-detail-card resume-detail-card--timeline reveal stagger-1 ${eduVisible ? "is-visible" : ""}`}
             data-reveal="left"
             {...tilt}
           >
-            <h3>Education</h3>
-            <ul className="resume-list">
-              {EDUCATION.map((item) => (
-                <li key={item.title}>
+            <div className="resume-card-header">
+              <h3>Education</h3>
+              <span className="resume-card-tag">Academic Track</span>
+            </div>
+            <ul className="resume-list resume-timeline">
+              {EDUCATION.map((item, idx) => (
+                <li key={item.title} style={{ "--item-i": idx }}>
                   <strong>{item.title}</strong>
-                  {item.detail}
+                  <span>{item.detail}</span>
                 </li>
               ))}
             </ul>
@@ -86,12 +86,20 @@ export default function Resume({ reducedMotion }) {
             data-reveal="right"
             {...tilt}
           >
-            <h3>Achievements &amp; Activities</h3>
-            <ul className="resume-list">
-              {ACHIEVEMENTS.map((item) => (
-                <li key={item.title}>
-                  <strong>{item.title}</strong>
-                  {item.detail}
+            <div className="resume-card-header">
+              <h3>Achievements &amp; Activities</h3>
+              <span className="resume-card-tag">Highlights</span>
+            </div>
+            <ul className="resume-list resume-numbered">
+              {ACHIEVEMENTS.map((item, idx) => (
+                <li key={item.title} style={{ "--item-i": idx }}>
+                  <span className="ach-num" aria-hidden="true">
+                    0{idx + 1}
+                  </span>
+                  <div>
+                    <strong>{item.title}</strong>
+                    <span>{item.detail}</span>
+                  </div>
                 </li>
               ))}
             </ul>

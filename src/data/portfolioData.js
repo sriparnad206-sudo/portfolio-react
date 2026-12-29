@@ -4,15 +4,15 @@ export const PROFILE = {
   lastName: "Dutta",
   fullName: "Sriparna Dutta",
   roles: [
-    "Graphic Designer & Frontend Developer",
+    "Graphic Designer & Web Developer",
     "Logo, Poster & Thumbnail Designer",
     "React.js & Canva Visual Creator",
     "BCA Student • Kolkata, India",
   ],
   tagline:
-    "A Kolkata-based graphic designer and frontend developer crafting memorable logos, posters, and thumbnails in Canva alongside responsive HTML, CSS, JavaScript, and React interfaces.",
+    "A Kolkata-based graphic designer and web developer crafting memorable logos, posters, and thumbnails in Canva alongside responsive HTML, CSS, JavaScript, and React interfaces.",
   aboutLead:
-    "I'm Sriparna Dutta, a graphic designer and frontend developer (BCA student at Brainware University, 2024–2027) based in Barasat, Kolkata.",
+    "I'm Sriparna Dutta, a graphic designer and web developer (BCA student at Brainware University, 2024–2027) based in Barasat, Kolkata.",
   aboutBio: [
     "My design focus centers on visual hierarchy, typography, and color harmony—designing custom logos, promotional posters, and high-click thumbnails in Canva that communicate clearly and memorably.",
     "Beyond graphic design, I build responsive websites and user interfaces using HTML5, CSS3, JavaScript, and React.js, alongside Node.js, Python, and MongoDB. I am currently seeking internship opportunities to contribute creative and technical value.",
@@ -39,6 +39,7 @@ export const MARQUEE_ITEMS = [
   "Logo Design",
   "Poster Design",
   "Thumbnail Design",
+  "Motion Graphics",
   "Canva Studio",
   "React.js",
   "Node.js",
@@ -51,7 +52,7 @@ export const VALUE_PILLARS = [
     tag: "Role Ready",
     title: "Internships & Junior Roles",
     description:
-      "Available for Graphic Design and Frontend Developer roles (On-site in Kolkata, Hybrid, or Remote).",
+      "Available for Graphic Design and Web Developer roles (On-site in Kolkata, Hybrid, or Remote).",
   },
   {
     tag: "Hybrid Workflow",
@@ -118,6 +119,21 @@ export const SKILLS = [
 
 export const PROJECTS = [
   {
+    id: "visual-theory-logo",
+    category: "design",
+    image: "./assets/logo-visual-theory.png",
+    alt: "Visual Theory Digital Design logo featuring geometric chameleon and color wheel emblem by Sriparna Dutta",
+    isLogo: true,
+    badges: ["Logo Design", "Brand Identity"],
+    title: "Visual Theory — Brand Logo",
+    description:
+      "Custom digital design studio logo for Visual Theory, pairing a geometric chameleon emblem, spectrum color-wheel eye, and fluid 'V' swoosh mark with clean typography.",
+    role: "Graphic & Logo Designer",
+    tools: "Canva, Logo Design, Color Theory, Typography",
+    linkText: "View Full Logo →",
+    linkHref: "./assets/logo-visual-theory.png",
+  },
+  {
     id: "coffee-poster",
     category: "design",
     image: "./assets/poster-coffee.jpg",
@@ -131,6 +147,66 @@ export const PROJECTS = [
     tools: "Canva, Typography, Visual Composition",
     linkText: "View Full Poster →",
     linkHref: "./assets/poster-coffee.jpg",
+  },
+  {
+    id: "burger-poster",
+    category: "design",
+    image: "./assets/poster-burger.jpg",
+    alt: "Super Delicious Burger promotional food poster in orange and black by Sriparna Dutta",
+    isPoster: true,
+    badges: ["Poster Design", "Food Campaign"],
+    title: "Super Delicious Burger — Poster",
+    description:
+      "High-contrast orange-and-black split promotional food poster with stacked 'BURGER' display typography, crisp product cutout, and free home delivery callout.",
+    role: "Graphic Designer",
+    tools: "Canva, Poster Layout, Typography",
+    linkText: "View Full Poster →",
+    linkHref: "./assets/poster-burger.jpg",
+  },
+  {
+    id: "rose-poster",
+    category: "design",
+    image: "./assets/poster-rose.jpg",
+    alt: "ROSE The Flower of Beauty and Pain editorial typography poster by Sriparna Dutta",
+    isPoster: true,
+    badges: ["Poster Design", "Editorial Art"],
+    title: "ROSE — Editorial Typography Poster",
+    description:
+      "Moody deep-crimson editorial poster titled 'ROSE — The Flower of Beauty and Pain', blending textured serif display type, poetic copy alignment, and dramatic floral lighting.",
+    role: "Graphic Designer",
+    tools: "Canva, Editorial Typography, Photo Compositing",
+    linkText: "View Full Poster →",
+    linkHref: "./assets/poster-rose.jpg",
+  },
+  {
+    id: "fresh-salad-motion",
+    category: "motion",
+    video: "./assets/motion-graphic.mp4",
+    alt: "Fresh Salad vertical motion graphic reel designed by Sriparna Dutta",
+    isPoster: true,
+    badges: ["Motion Graphic", "1080 × 1920 Reel"],
+    title: "Fresh Salad — Motion Graphic Reel",
+    description:
+      "Vertical 8-second promotional motion graphic for Fresh Salad featuring animated diagonal green panels, sliding bowl and leaf transitions, and kinetic text reveals.",
+    role: "Motion & Graphic Designer",
+    tools: "Canva Motion Graphics, Video Transitions, Kinetic Type",
+    linkText: "Open Full Video →",
+    linkHref: "./assets/motion-graphic.mp4",
+  },
+  {
+    id: "vitamin-c-motion",
+    category: "motion",
+    video: "./assets/motion-vitamin-c.mp4",
+    alt: "Vitamin C Natural Serum skincare promotional motion graphic designed by Sriparna Dutta",
+    isPoster: true,
+    badges: ["Motion Graphic", "Product Reel"],
+    title: "Vitamin C — Natural Serum Reel",
+    description:
+      "Vertical 10-second skincare product motion graphic featuring animated citrus splash reveals, floating Vitamin C droplet graphics, and callout annotations on a clean cream canvas.",
+    role: "Motion & Graphic Designer",
+    tools: "Canva Motion Graphics, Product Compositing, Kinetic Type",
+    linkText: "Open Full Video →",
+    linkHref: "./assets/motion-vitamin-c.mp4",
   },
   {
     id: "diet-planner",
@@ -234,5 +310,7 @@ export const CONTACT = {
   location: "Barasat, Kolkata, West Bengal 700124",
   github: "https://github.com/sriparnad206-sudo",
   linkedin: "https://www.linkedin.com/in/sriparna-dutta-365a56329",
+  pinterest: "https://pin.it/4zPK9Nva5",
+  leetcode: "https://leetcode.com/u/Sri_dutta13/",
   resumePdf: "./assets/Sriparna_Dutta_Resume.pdf",
 };

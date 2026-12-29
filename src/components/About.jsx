@@ -1,8 +1,8 @@
 import { useRef } from "react";
 import { PROFILE, VALUE_PILLARS } from "../data/portfolioData";
-import { useReveal } from "../hooks/usePortfolioEffects";
+import { getTiltHandlers, useReveal } from "../hooks/usePortfolioEffects";
 
-export default function About() {
+export default function About({ reducedMotion }) {
   const headingRef = useRef(null);
   const frameRef = useRef(null);
   const contentRef = useRef(null);
@@ -12,6 +12,7 @@ export default function About() {
   const frameVisible = useReveal(frameRef);
   const contentVisible = useReveal(contentRef);
   const stripVisible = useReveal(stripRef);
+  const portraitTilt = getTiltHandlers(reducedMotion, -4);
 
   return (
     <section id="about" className="section section-alt">
@@ -24,7 +25,7 @@ export default function About() {
           <p className="section-label">01 &mdash; About Me</p>
           <h2>
             Where <span className="serif-italic">graphic design</span> meets
-            frontend development
+            web development
           </h2>
         </div>
 
@@ -33,9 +34,11 @@ export default function About() {
             ref={frameRef}
             className={`about-image-frame reveal ${frameVisible ? "is-visible" : ""}`}
             data-reveal="left"
+            {...portraitTilt}
           >
-            <div className="about-halo" aria-hidden="true" />
             <div className="about-image-wrap">
+              <span className="corner-tick corner-tick--tl" aria-hidden="true" />
+              <span className="corner-tick corner-tick--br" aria-hidden="true" />
               <img
                 src={PROFILE.portrait}
                 alt={`Portrait of ${PROFILE.fullName}`}
@@ -43,8 +46,12 @@ export default function About() {
                 width="480"
                 height="600"
               />
+              <div className="about-frame-caption">
+                <span>BARASAT &bull; KOLKATA</span>
+                <span>01 / PROFILE</span>
+              </div>
             </div>
-            <div className="about-badge">Graphic Design &amp; Frontend Dev</div>
+            <div className="about-badge">Graphic Design &amp; Web Dev</div>
           </div>
 
           <div
@@ -60,7 +67,8 @@ export default function About() {
             <ul className="about-details">
               {PROFILE.aboutDetails.map((item) => (
                 <li key={item.label}>
-                  <strong>{item.label}:</strong> {item.value}
+                  <strong>{item.label}</strong>
+                  <span>{item.value}</span>
                 </li>
               ))}
             </ul>
@@ -73,9 +81,16 @@ export default function About() {
           data-reveal="up"
           aria-label="Recruiter highlights"
         >
-          {VALUE_PILLARS.map((item) => (
-            <div className="value-item" key={item.title}>
-              <span className="value-tag">{item.tag}</span>
+          {VALUE_PILLARS.map((item, idx) => (
+            <div
+              className="value-item"
+              key={item.title}
+              style={{ "--item-i": idx }}
+            >
+              <div className="value-top">
+                <span className="value-tag">{item.tag}</span>
+                <span className="value-index">0{idx + 1}</span>
+              </div>
               <h3>{item.title}</h3>
               <p>{item.description}</p>
             </div>

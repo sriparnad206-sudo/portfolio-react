@@ -19,15 +19,21 @@ function SkillCard({ skill, index, reducedMotion }) {
       data-reveal="up"
       {...tilt}
     >
-      <div className="skill-icon" aria-hidden="true">
-        {skill.num}
+      <div className="skill-card-head">
+        <div className="skill-icon" aria-hidden="true">
+          {skill.num}
+        </div>
+        <span className="skill-percent" aria-hidden="true">
+          {count}%
+        </span>
       </div>
+
       <h3>{skill.title}</h3>
       <p>{skill.description}</p>
+
       <div className="skill-meter" aria-hidden="true">
         <div className="skill-meter-label">
           <span>{skill.meterLabel}</span>
-          <span>{count}%</span>
         </div>
         <div className="skill-meter-track">
           <span
@@ -36,9 +42,12 @@ function SkillCard({ skill, index, reducedMotion }) {
           />
         </div>
       </div>
+
       <ul className="skill-tags">
-        {skill.tags.map((tag) => (
-          <li key={tag}>{tag}</li>
+        {skill.tags.map((tag, tagIdx) => (
+          <li key={tag} style={{ "--tag-i": tagIdx }}>
+            {tag}
+          </li>
         ))}
       </ul>
     </article>
@@ -54,14 +63,20 @@ export default function Skills({ reducedMotion }) {
       <div className="container">
         <div
           ref={headingRef}
-          className={`section-heading reveal ${headingVisible ? "is-visible" : ""}`}
+          className={`section-heading section-heading--split reveal ${headingVisible ? "is-visible" : ""}`}
           data-reveal="up"
         >
-          <p className="section-label">02 &mdash; Capabilities</p>
-          <h2>
-            Design disciplines &amp;{" "}
-            <span className="serif-italic">technical craft</span>
-          </h2>
+          <div>
+            <p className="section-label">02 &mdash; Capabilities</p>
+            <h2>
+              Design disciplines &amp;{" "}
+              <span className="serif-italic">technical craft</span>
+            </h2>
+          </div>
+          <p className="section-aside">
+            A balanced creative-engineering workflow bridging visual storytelling
+            and responsive frontend code.
+          </p>
         </div>
 
         <div className="skills-grid">
